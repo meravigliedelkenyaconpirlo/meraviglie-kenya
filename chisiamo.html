@@ -157,9 +157,8 @@ E siamo conosciuti per essere bravi in questo!
 
 </section>
 
-<style>
-/* ABOUT DESCRIPTION SECTION */
 
+<style>
 .about-description {
     width: 100%;
     background-color: #f8f8f5;
@@ -170,7 +169,7 @@ E siamo conosciuti per essere bravi in questo!
 .about-description-container {
     max-width: 900px;
     margin: 0 auto;
-    text-align: center;
+    text-align: left;
 }
 
 .about-description h2 {
@@ -178,6 +177,7 @@ E siamo conosciuti per essere bravi in questo!
     color: #333333;
     margin-bottom: 25px;
     font-weight: 600;
+    text-align: left;
 }
 
 .about-description p {
@@ -185,7 +185,24 @@ E siamo conosciuti per essere bravi in questo!
     line-height: 1.9;
     color: #555555;
     margin-bottom: 22px;
+    text-align: left;
 }
+
+@media (max-width: 768px) {
+    .about-description {
+        padding: 35px 18px;
+    }
+
+    .about-description h2 {
+        font-size: 24px;
+    }
+
+    .about-description p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+}
+</style>
 
 /* MOBILE RESPONSIVENESS */
 

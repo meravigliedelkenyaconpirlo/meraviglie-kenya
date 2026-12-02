@@ -259,55 +259,5 @@ line-height:1.8;
 color:#666;
 
 }
-/* Make image look clickable */
-.about-image img {
-    cursor: zoom-in;
-    transition: transform 0.3s ease;
-}
 
-.about-image img:hover {
-    transform: scale(1.02);
-}
-
-/* Fullscreen popup background */
-.image-lightbox {
-    display: none;
-    position: fixed;
-    z-index: 99999;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.92);
-    justify-content: center;
-    align-items: center;
-    padding: 30px;
-}
-
-/* Enlarged image */
-.lightbox-content {
-    max-width: 90%;
-    max-height: 90vh;
-    object-fit: contain;
-    border-radius: 8px;
-    animation: zoomIn 0.3s ease;
-}
-
-/* Close button */
-.lightbox-close {
-    position: absolute;
-    top: 20px;
-    right: 35px;
-    color: white;
-    font-size: 45px;
-    cursor: pointer;
-}
-
-@keyframes zoomIn {
-    from {
-        transform: scale(0.7);
-        opacity: 0;
-    }
-    to {
-        transform: scale(1);
-        opacity: 1;
-    }
-}
 

@@ -183,11 +183,13 @@ E siamo conosciuti per essere bravi in questo!
 
 </section>
 
-    <style>
+   
+<style>
 .about-description {
     width: 100%;
     background-color: #f8f8f5;
-    padding: 60px 20px;
+    padding: 15px 20px 30px;
+    margin-top: 0;
     box-sizing: border-box;
 }
 
@@ -198,33 +200,39 @@ E siamo conosciuti per essere bravi in questo!
 }
 
 .about-description h2 {
-    font-size: 30px;
-    color: #333333;
-    margin-bottom: 25px;
-    font-weight: 600;
+    font-size: 28px;
+    color: #333;
+    margin: 0 0 15px;
     text-align: left;
 }
 
 .about-description p {
     font-size: 17px;
-    line-height: 1.9;
-    color: #555555;
-    margin-bottom: 22px;
+    line-height: 1.8;
+    color: #555;
+    margin: 0 0 15px;
     text-align: left;
 }
 
+/* Reduce space below the image section */
+.about-hero {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+/* Mobile */
 @media (max-width: 768px) {
     .about-description {
-        padding: 35px 18px;
+        padding: 10px 18px 25px;
     }
 
     .about-description h2 {
-        font-size: 24px;
+        font-size: 23px;
     }
 
     .about-description p {
         font-size: 16px;
-        line-height: 1.8;
+        line-height: 1.7;
     }
 }
 </style>

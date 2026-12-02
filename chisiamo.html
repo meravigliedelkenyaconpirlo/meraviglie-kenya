@@ -183,57 +183,53 @@ E siamo conosciuti per essere bravi in questo!
 
 </section>
 
-   
+
 <style>
+/* REMOVE SPACE BELOW ABOUT IMAGE */
+.about-hero {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+/* REMOVE EXTRA IMAGE SPACING */
+.about-image {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.about-image img {
+    display: block;
+    margin-bottom: 0 !important;
+}
+
+/* TEXT SECTION - CLOSE TO IMAGE */
 .about-description {
     width: 100%;
-    background-color: #f8f8f5;
-    padding: 15px 20px 30px;
-    margin-top: 0;
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 30px;
+    background: #f8f8f5;
     box-sizing: border-box;
 }
 
 .about-description-container {
     max-width: 900px;
     margin: 0 auto;
+    padding-top: 5px;
     text-align: left;
 }
 
 .about-description h2 {
-    font-size: 28px;
-    color: #333;
-    margin: 0 0 15px;
-    text-align: left;
+    margin-top: 0 !important;
+    margin-bottom: 15px;
 }
 
 .about-description p {
     font-size: 17px;
     line-height: 1.8;
     color: #555;
-    margin: 0 0 15px;
-    text-align: left;
-}
-
-/* Reduce space below the image section */
-.about-hero {
-    margin-bottom: 0 !important;
-    padding-bottom: 0 !important;
-}
-
-/* Mobile */
-@media (max-width: 768px) {
-    .about-description {
-        padding: 10px 18px 25px;
-    }
-
-    .about-description h2 {
-        font-size: 23px;
-    }
-
-    .about-description p {
-        font-size: 16px;
-        line-height: 1.7;
-    }
+    margin-top: 0;
+    margin-bottom: 15px;
 }
 </style>
 
